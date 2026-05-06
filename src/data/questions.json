@@ -1,0 +1,352 @@
+[
+  {
+    "id": 1,
+    "level": "iniciante",
+    "statement": "Claude Code é um ambiente de desenvolvimento integrado (IDE) completo.",
+    "answer": false,
+    "explanation": "Claude Code é um agente de IA para terminal, não um IDE. Ele opera via CLI e se integra a editores existentes como VS Code e JetBrains."
+  },
+  {
+    "id": 2,
+    "level": "iniciante",
+    "statement": "Claude Code pode ler e editar arquivos do projeto diretamente.",
+    "answer": true,
+    "explanation": "Claude Code tem acesso ao sistema de arquivos local e pode ler, criar e modificar arquivos com permissão do usuário."
+  },
+  {
+    "id": 3,
+    "level": "iniciante",
+    "statement": "Para usar Claude Code, o usuário precisa escrever código explicitamente.",
+    "answer": false,
+    "explanation": "Claude Code opera por linguagem natural — você descreve o que quer e ele executa as ações necessárias."
+  },
+  {
+    "id": 4,
+    "level": "iniciante",
+    "statement": "Claude Code está disponível apenas para usuários do plano Pro da Anthropic.",
+    "answer": false,
+    "explanation": "Claude Code está disponível nos planos Pro, Team e Enterprise da Anthropic, além do acesso via API."
+  },
+  {
+    "id": 5,
+    "level": "iniciante",
+    "statement": "É possível usar Claude Code em qualquer sistema operacional com suporte a Node.js.",
+    "answer": true,
+    "explanation": "Claude Code funciona em macOS, Linux e Windows (via WSL ou nativo), pois é distribuído como pacote npm."
+  },
+  {
+    "id": 6,
+    "level": "iniciante",
+    "statement": "Por padrão, Claude Code executa ações no terminal sem pedir confirmação do usuário.",
+    "answer": false,
+    "explanation": "Por padrão, Claude Code solicita aprovação do usuário antes de executar ações que podem alterar arquivos ou executar comandos."
+  },
+  {
+    "id": 7,
+    "level": "iniciante",
+    "statement": "Claude Code consegue entender o contexto de um projeto ao ler os arquivos relevantes.",
+    "answer": true,
+    "explanation": "Claude Code lê arquivos do projeto para compreender a estrutura e o código existente antes de propor alterações."
+  },
+  {
+    "id": 8,
+    "level": "iniciante",
+    "statement": "Claude Code substitui completamente a necessidade de um desenvolvedor humano.",
+    "answer": false,
+    "explanation": "Claude Code é uma ferramenta de apoio ao desenvolvedor — ele aumenta a produtividade, mas a supervisão e tomada de decisões humanas continuam essenciais."
+  },
+  {
+    "id": 9,
+    "level": "iniciante",
+    "statement": "Claude Code tem acesso à internet por padrão para buscar documentação.",
+    "answer": false,
+    "explanation": "Claude Code não acessa a internet por padrão. Ele opera sobre o código e arquivos locais do projeto."
+  },
+  {
+    "id": 10,
+    "level": "iniciante",
+    "statement": "É obrigatório instalar uma extensão no VS Code para usar o Claude Code.",
+    "answer": false,
+    "explanation": "Claude Code funciona diretamente pelo terminal. A integração com VS Code é opcional e aprimora a experiência, mas não é obrigatória."
+  },
+  {
+    "id": 11,
+    "level": "iniciante",
+    "statement": "Claude Code mantém memória automática entre sessões diferentes por padrão.",
+    "answer": false,
+    "explanation": "Cada sessão do Claude Code começa sem memória das anteriores. A persistência pode ser configurada manualmente via CLAUDE.md ou ferramentas de memória."
+  },
+  {
+    "id": 12,
+    "level": "iniciante",
+    "statement": "Claude Code pode escrever testes automatizados para código existente.",
+    "answer": true,
+    "explanation": "Claude Code consegue analisar código existente e gerar suítes de testes unitários, de integração ou end-to-end."
+  },
+  {
+    "id": 13,
+    "level": "iniciante",
+    "statement": "Claude Code só funciona com projetos JavaScript e TypeScript.",
+    "answer": false,
+    "explanation": "Claude Code suporta múltiplas linguagens, incluindo Python, Go, Rust, Java, C++, entre outras."
+  },
+  {
+    "id": 14,
+    "level": "iniciante",
+    "statement": "Claude Code é desenvolvido e mantido pela Anthropic.",
+    "answer": true,
+    "explanation": "Claude Code é o produto oficial de agente de IA para desenvolvimento da Anthropic, empresa criadora do modelo Claude."
+  },
+  {
+    "id": 15,
+    "level": "iniciante",
+    "statement": "Claude Code pode ajudar a revisar e explicar pull requests.",
+    "answer": true,
+    "explanation": "Claude Code pode analisar diffs, resumir mudanças, identificar problemas e sugerir melhorias em pull requests."
+  },
+  {
+    "id": 16,
+    "level": "iniciante",
+    "statement": "É necessário pagar por uso adicional além da assinatura para usar Claude Code.",
+    "answer": false,
+    "explanation": "O uso do Claude Code está incluído na assinatura dos planos elegíveis, sem cobrança adicional por uso."
+  },
+  {
+    "id": 17,
+    "level": "iniciante",
+    "statement": "Claude Code pode criar, mover e deletar arquivos e pastas no projeto.",
+    "answer": true,
+    "explanation": "Com permissão do usuário, Claude Code executa operações de sistema de arquivos como criação, movimentação e exclusão."
+  },
+  {
+    "id": 18,
+    "level": "iniciante",
+    "statement": "Claude Code funciona apenas com projetos que usam Git.",
+    "answer": false,
+    "explanation": "Claude Code funciona com qualquer projeto local, independentemente de usar ou não controle de versão."
+  },
+  {
+    "id": 19,
+    "level": "iniciante",
+    "statement": "Claude Code pode explicar trechos de código em linguagem natural.",
+    "answer": true,
+    "explanation": "Explicar código é uma das capacidades centrais do Claude Code — ele detalha o que um trecho faz, por que foi escrito assim e possíveis melhorias."
+  },
+  {
+    "id": 20,
+    "level": "iniciante",
+    "statement": "Claude Code é exclusivo para sistemas macOS.",
+    "answer": false,
+    "explanation": "Claude Code suporta macOS, Linux e Windows (via terminal nativo ou WSL)."
+  },
+  {
+    "id": 21,
+    "level": "intermediario",
+    "statement": "O comando /clear reseta o contexto da conversa atual no Claude Code.",
+    "answer": true,
+    "explanation": "O /clear limpa o histórico da conversa, liberando espaço de contexto sem encerrar a sessão."
+  },
+  {
+    "id": 22,
+    "level": "intermediario",
+    "statement": "O arquivo CLAUDE.md fornece instruções persistentes ao Claude Code sobre o projeto.",
+    "answer": true,
+    "explanation": "O CLAUDE.md é lido automaticamente ao iniciar uma sessão e serve como guia de contexto, convenções e comandos do projeto."
+  },
+  {
+    "id": 23,
+    "level": "intermediario",
+    "statement": "O comando /compact comprime o histórico da conversa para reduzir uso de tokens.",
+    "answer": true,
+    "explanation": "O /compact resume o histórico em uma versão compacta, mantendo o essencial e liberando espaço no contexto."
+  },
+  {
+    "id": 24,
+    "level": "intermediario",
+    "statement": "Por padrão, Claude Code só executa ferramentas aprovadas explicitamente pelo usuário.",
+    "answer": true,
+    "explanation": "O modelo de permissões padrão exige aprovação do usuário para cada ação potencialmente destrutiva ou sensível."
+  },
+  {
+    "id": 25,
+    "level": "intermediario",
+    "statement": "A flag --dangerously-skip-permissions desativa todas as confirmações de permissão.",
+    "answer": true,
+    "explanation": "Essa flag é destinada a ambientes automatizados (como CI/CD) e remove todas as pausas para confirmação — use com cautela."
+  },
+  {
+    "id": 26,
+    "level": "intermediario",
+    "statement": "O modo headless do Claude Code permite executá-lo em scripts sem interação.",
+    "answer": true,
+    "explanation": "Com a flag -p (ou --print), Claude Code executa um prompt e imprime a resposta sem modo interativo, ideal para automações."
+  },
+  {
+    "id": 27,
+    "level": "intermediario",
+    "statement": "O arquivo .claudeignore exclui arquivos do contexto de forma similar ao .gitignore.",
+    "answer": true,
+    "explanation": "O .claudeignore usa a mesma sintaxe do .gitignore para impedir que Claude Code leia determinados arquivos ou diretórios."
+  },
+  {
+    "id": 28,
+    "level": "intermediario",
+    "statement": "Claude Code pode fazer commit e push diretamente para repositórios Git.",
+    "answer": true,
+    "explanation": "Claude Code pode executar git add, commit, push e outros comandos Git com permissão do usuário."
+  },
+  {
+    "id": 29,
+    "level": "intermediario",
+    "statement": "O comando /help lista todos os comandos slash disponíveis no Claude Code.",
+    "answer": true,
+    "explanation": "O /help exibe a lista de comandos slash disponíveis com suas descrições."
+  },
+  {
+    "id": 30,
+    "level": "intermediario",
+    "statement": "Claude Code pode visualizar e analisar imagens enviadas pelo usuário.",
+    "answer": true,
+    "explanation": "Claude Code é multimodal e aceita imagens como input — útil para analisar screenshots, diagramas ou mockups de UI."
+  },
+  {
+    "id": 31,
+    "level": "intermediario",
+    "statement": "Os hooks do Claude Code são scripts que disparam em eventos como tool calls.",
+    "answer": true,
+    "explanation": "Hooks são comandos shell configurados no settings.json que executam em eventos como PreToolUse, PostToolUse, Start e Stop."
+  },
+  {
+    "id": 32,
+    "level": "intermediario",
+    "statement": "Claude Code tem um limite fixo e imutável de contexto que nunca pode ser expandido.",
+    "answer": false,
+    "explanation": "O contexto pode ser gerenciado com /compact e /clear, e projetos com prompt caching podem ser configurados para uso eficiente."
+  },
+  {
+    "id": 33,
+    "level": "intermediario",
+    "statement": "O comando /init cria automaticamente um arquivo CLAUDE.md para o projeto.",
+    "answer": true,
+    "explanation": "O /init analisa o repositório e gera um CLAUDE.md com comandos comuns, arquitetura e orientações para futuras sessões."
+  },
+  {
+    "id": 34,
+    "level": "intermediario",
+    "statement": "É possível passar instruções ao Claude Code via argumento de linha de comando sem abrir o modo interativo.",
+    "answer": true,
+    "explanation": "Com `claude -p \"sua instrução\"`, o Claude Code executa a tarefa e retorna a resposta sem abrir o REPL interativo."
+  },
+  {
+    "id": 35,
+    "level": "intermediario",
+    "statement": "Claude Code pode acessar variáveis de ambiente do sistema operacional durante a sessão.",
+    "answer": true,
+    "explanation": "Claude Code herda as variáveis de ambiente do shell em que foi iniciado e pode usá-las em comandos e scripts."
+  },
+  {
+    "id": 36,
+    "level": "intermediario",
+    "statement": "O modo de permissão bypassPermissions desativa completamente as confirmações de ação.",
+    "answer": true,
+    "explanation": "O bypassPermissions é uma configuração avançada que remove todas as pausas de confirmação — indicado apenas para ambientes isolados e confiáveis."
+  },
+  {
+    "id": 37,
+    "level": "intermediario",
+    "statement": "Claude Code lê automaticamente o README.md do projeto ao iniciar qualquer sessão.",
+    "answer": false,
+    "explanation": "Claude Code lê arquivos conforme o contexto da tarefa exige. O CLAUDE.md é o arquivo de contexto prioritário, não o README."
+  },
+  {
+    "id": 38,
+    "level": "intermediario",
+    "statement": "É possível configurar Claude Code para usar um modelo específico via settings.json.",
+    "answer": true,
+    "explanation": "O arquivo settings.json permite configurar o modelo padrão, permissões, hooks e outras preferências do Claude Code."
+  },
+  {
+    "id": 39,
+    "level": "intermediario",
+    "statement": "O comando /review no Claude Code analisa qualquer código do projeto e sugere melhorias de arquitetura.",
+    "answer": false,
+    "explanation": "O /review é uma skill voltada para revisão de pull requests, não uma análise geral de arquitetura de código."
+  },
+  {
+    "id": 40,
+    "level": "intermediario",
+    "statement": "Claude Code pode ser usado via extensões em IDEs como VS Code e JetBrains.",
+    "answer": true,
+    "explanation": "Existem extensões oficiais do Claude Code para VS Code e JetBrains que integram o agente diretamente no ambiente de desenvolvimento."
+  },
+  {
+    "id": 41,
+    "level": "avancado",
+    "statement": "O MCP (Model Context Protocol) permite que Claude Code se conecte a ferramentas e fontes de dados externas.",
+    "answer": true,
+    "explanation": "O MCP é um protocolo aberto que permite ao Claude Code se integrar com bancos de dados, APIs, ferramentas e outros sistemas via servidores MCP."
+  },
+  {
+    "id": 42,
+    "level": "avancado",
+    "statement": "Subagentes no Claude Code Agent SDK podem ser executados em paralelo.",
+    "answer": true,
+    "explanation": "O Agent SDK suporta execução paralela de subagentes, permitindo dividir tarefas complexas e processá-las simultaneamente."
+  },
+  {
+    "id": 43,
+    "level": "avancado",
+    "statement": "O Claude Code Agent SDK requer que o desenvolvedor hospede sua própria infraestrutura de modelos.",
+    "answer": false,
+    "explanation": "O Agent SDK usa a API da Anthropic como backend — não é necessário hospedar modelos próprios."
+  },
+  {
+    "id": 44,
+    "level": "avancado",
+    "statement": "Hooks do tipo PreToolUse podem cancelar a execução de uma ferramenta antes que ela ocorra.",
+    "answer": true,
+    "explanation": "Um hook PreToolUse pode inspecionar a chamada de ferramenta e retornar um código de saída não-zero para cancelá-la, impedindo a execução."
+  },
+  {
+    "id": 45,
+    "level": "avancado",
+    "statement": "O MCP suporta apenas WebSocket como protocolo de transporte.",
+    "answer": false,
+    "explanation": "O MCP suporta múltiplos transportes: stdio (para processos locais) e HTTP com SSE (para servidores remotos)."
+  },
+  {
+    "id": 46,
+    "level": "avancado",
+    "statement": "É possível criar servidores MCP customizados em qualquer linguagem que suporte comunicação via stdio.",
+    "answer": true,
+    "explanation": "Servidores MCP podem ser escritos em qualquer linguagem — Python, Go, Rust, Node.js etc. — desde que implementem o protocolo MCP via stdio ou HTTP."
+  },
+  {
+    "id": 47,
+    "level": "avancado",
+    "statement": "O Agent SDK permite criar agentes que delegam subtarefas a outros agentes (subagentes).",
+    "answer": true,
+    "explanation": "Padrões de orquestração do Agent SDK permitem que um agente coordenador lance subagentes para executar partes específicas de uma tarefa maior."
+  },
+  {
+    "id": 48,
+    "level": "avancado",
+    "statement": "Hooks do Claude Code são configurados exclusivamente via linha de comando.",
+    "answer": false,
+    "explanation": "Hooks são configurados no arquivo settings.json (global em ~/.claude/ ou por projeto em .claude/), não via linha de comando."
+  },
+  {
+    "id": 49,
+    "level": "avancado",
+    "statement": "A API do Claude suporta chamadas de múltiplas ferramentas em paralelo em uma única resposta do modelo.",
+    "answer": true,
+    "explanation": "O Claude pode emitir múltiplos tool_use blocks em uma única resposta, permitindo que o cliente execute ferramentas em paralelo e retorne todos os resultados de uma vez."
+  },
+  {
+    "id": 50,
+    "level": "avancado",
+    "statement": "Claude Code pode ser integrado a pipelines de CI/CD para automatizar tarefas de desenvolvimento.",
+    "answer": true,
+    "explanation": "Via modo headless (-p), Claude Code pode ser executado em workflows de GitHub Actions, GitLab CI e outros sistemas de CI/CD para automação de tarefas."
+  }
+]
